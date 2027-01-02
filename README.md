@@ -4,6 +4,8 @@
 
 **Your personal stylist. Your personal inventory. Your personal smart wardrobe.**
 
+[![Vastra on the App Store](https://img.shields.io/badge/App_Store-000000?style=flat&logo=apple&logoColor=white)](https://apps.apple.com/app/vastra/id6850459881)
+
 https://github.com/user-attachments/assets/6c8c49a0-b35c-4935-8fe0-dd7c167b15dc
 
 https://github.com/user-attachments/assets/3e08c091-c22c-49e7-976d-fb5ede8b3f09
@@ -24,6 +26,8 @@ categorises them, suggests outfits for today's weather, and lets you try
 combinations on virtually before you open the closet. It installs as a PWA on
 phones and desktops, and supports several accounts on one instance, each with
 its own isolated closet.
+
+Vastra is also an app for iPhone and iPad, [on the App Store](https://apps.apple.com/app/vastra/id6850459881).
 
 - **Closet:** photo → AI fills in category, colours, season and occasion. Scan a
   care label for brand, size and material. Keep several views per item.
